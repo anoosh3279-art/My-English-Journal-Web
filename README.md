@@ -1,0 +1,1 @@
+# My English Journal\n\nA lightweight English learning journal built with Flutter. The web app is deployed automatically to GitHub Pages after each push to `main`.\n
